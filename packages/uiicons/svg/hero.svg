@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+      <linearGradient id="hgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D3CBFF"/><stop offset=".42" stop-color="#9B8CFF"/><stop offset="1" stop-color="#4F72FF"/></linearGradient>
+      <linearGradient id="hsoft" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B8CFF" stop-opacity=".22"/><stop offset="1" stop-color="#4F72FF" stop-opacity=".015"/></linearGradient>
+      <linearGradient id="hedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B8CFF" stop-opacity=".65"/><stop offset="1" stop-color="#4F72FF" stop-opacity=".08"/></linearGradient>
+      <radialGradient id="hglow"><stop offset="0" stop-color="#9B8CFF" stop-opacity=".22"/><stop offset="1" stop-color="#9B8CFF" stop-opacity="0"/></radialGradient>
+      <pattern id="hgrid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/></pattern>
+      <filter id="hshadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+      <filter id="hsmallshadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs><rect width="1920" height="1080" fill="#0A0C20"/><rect width="1920" height="1080" fill="url(#hgrid)"/><ellipse cx="1530" cy="510" rx="650" ry="590" fill="url(#hglow)"/>
+      <path d="M0 910 C420 760 680 1120 1110 940 S1630 730 1920 870" fill="none" stroke="#9B8CFF" stroke-opacity=".10" stroke-width="2"/><path d="M0 950 C430 810 700 1140 1110 980 S1610 790 1920 910" fill="none" stroke="#9B8CFF" stroke-opacity=".07" stroke-width="1"/>
+      <g opacity=".16"><path d="M1280 0 V1080 M1440 0 V1080 M1600 0 V1080 M1760 0 V1080" stroke="#FFFFFF" stroke-width="1"/></g>
+      <g transform="translate(156 210) scale(0.45)"><rect x="18" y="18" width="72" height="72" rx="20" fill="url(#hgrad)"/><rect x="110" y="18" width="72" height="72" rx="20" fill="url(#hgrad)" opacity=".82"/><rect x="18" y="110" width="72" height="72" rx="20" fill="url(#hgrad)" opacity=".78"/><rect x="110" y="110" width="72" height="72" rx="20" fill="url(#hgrad)" opacity=".95"/></g><text x="280" y="268" font-family="Inter, Inter Display, Arial, sans-serif" font-size="26" letter-spacing="7" font-weight="600" fill="#A9B6CA">UIIcons</text>
+      <text x="156" y="540" font-family="Inter, Inter Display, Arial, sans-serif" font-size="134" font-weight="680" fill="#F7F9FF">UI<tspan fill="#9B8CFF">Icons</tspan></text>
+      <text x="160" y="700" font-family="Inter, Inter Display, Arial, sans-serif" font-size="34" font-weight="400" fill="#B8C5D8">A crisp icon language for modern interfaces</text>
+      <path d="M160 770 H510" stroke="#9B8CFF" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <text x="160" y="830" font-family="Inter, Inter Display, Arial, sans-serif" font-size="20" letter-spacing="4" fill="#728198">P1MO  /  UIIcons</text>
+      <ellipse cx="1383.0" cy="539.5" rx="390" ry="330" fill="url(#hglow)"/><g transform="translate(1040 270) scale(0.98)">
+      <rect x="0" y="0" width="700" height="540" rx="34" fill="url(#hsoft)" stroke="#9B8CFF" stroke-opacity=".28" stroke-width="2"/>
+      <path d="M30 82 H670" stroke="#FFFFFF" stroke-opacity=".11" stroke-width="2"/>
+      <circle cx="42" cy="42" r="6" fill="#9B8CFF" opacity=".9"/><circle cx="66" cy="42" r="6" fill="#FFFFFF" opacity=".32"/><circle cx="90" cy="42" r="6" fill="#FFFFFF" opacity=".18"/>
+      <rect x="28" y="110" width="644" height="402" rx="24" fill="#030712" fill-opacity=".34" stroke="#FFFFFF" stroke-opacity=".07"/>
+    <g transform="translate(103 145)"><g fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".16" stroke-width="2"><rect x="0" y="0" width="150" height="140" rx="24"/><rect x="170" y="0" width="150" height="140" rx="24"/><rect x="340" y="0" width="150" height="140" rx="24"/><rect x="0" y="166" width="150" height="140" rx="24"/><rect x="170" y="166" width="150" height="140" rx="24"/><rect x="340" y="166" width="150" height="140" rx="24"/></g><g stroke="url(#hgrad)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M48 72 H102 M75 45 V99"/><circle cx="245" cy="70" r="28"/><path d="M213 237 L245 204 L277 237 L245 270 Z"/><path d="M385 46 H435 V96 H385 Z M395 57 L425 85 M425 57 L395 85"/><path d="M48 214 H102 V268 H48 Z M60 241 H90"/><path d="M390 230 C390 204 432 204 432 230 C432 249 411 262 411 262 C411 262 390 249 390 230 Z"/></g></g></g>
+      <text x="160" y="1014" font-family="Inter, Inter Display, Arial, sans-serif" font-size="17" letter-spacing="3" fill="#607089">A DISTINCTIVE TOOL FOR BUILDERS</text>
+    </svg>
