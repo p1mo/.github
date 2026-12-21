@@ -8,9 +8,6 @@
   <a href="https://p1mo.dev">
     <img src="https://img.shields.io/badge/p1mo.dev-0d1117?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
   </a>
-  <a href="https://buymeacoffee.com/p1mo">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
-  </a>
 </div>
 
 </div>
@@ -97,7 +94,7 @@ Here on GitHub, you'll find my open-source projects, experiments, and ideas brou
 
 <div align="center">
 
-**[p1mo.dev](https://p1mo.dev)** · **[Buy Me a Coffee](https://buymeacoffee.com/p1mo)**
+**[p1mo.dev](https://p1mo.dev)**
 
 Open to conversations about focused engineering and open-source work.
 
