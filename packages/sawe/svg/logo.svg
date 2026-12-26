@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-<defs>
-      <linearGradient id="lgrad" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#FFE0A7"/><stop offset=".46" stop-color="#FFAC45"/><stop offset="1" stop-color="#EF7418"/>
-      </linearGradient>
-      <linearGradient id="lgrad2" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#FFAC45"/><stop offset="1" stop-color="#EF7418"/>
-      </linearGradient>
-    </defs>
-<g transform="translate(194 218) scale(3.18)">
-      <path d="M34 36 H77 C77 5 123 5 123 36 H166 Q181 36 181 51 V79 C150 79 150 121 181 121 V165 Q181 180 166 180 H34 Q19 180 19 165 V51 Q19 36 34 36 Z" fill="url(#lgrad)"/>
-      <path d="M38 43 H72" fill="none" stroke="#FFF0D6" stroke-opacity=".30" stroke-width="4" stroke-linecap="round"/>
-    </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><g transform="translate(182 182) scale(3.3)"><defs><linearGradient id="m-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD58A"/><stop offset="0.5" stop-color="#FFA63D"/><stop offset="1" stop-color="#EC6A12"/></linearGradient><linearGradient id="m-s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.08"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><path d="M38 42H76C82 42 84 39 80 33C68 12 88 4 100 4C112 4 132 12 120 33C116 39 118 42 124 42H154Q172 42 172 60V90C172 96 169 98 163 94C142 82 134 100 134 110C134 120 142 138 163 126C169 122 172 124 172 130V164Q172 182 154 182H38Q20 182 20 164V60Q20 42 38 42Z" transform="translate(0 9)" fill="#B4480A"/><path d="M38 42H76C82 42 84 39 80 33C68 12 88 4 100 4C112 4 132 12 120 33C116 39 118 42 124 42H154Q172 42 172 60V90C172 96 169 98 163 94C142 82 134 100 134 110C134 120 142 138 163 126C169 122 172 124 172 130V164Q172 182 154 182H38Q20 182 20 164V60Q20 42 38 42Z" fill="url(#m-a)"/><path d="M38 42H76C82 42 84 39 80 33C68 12 88 4 100 4C112 4 132 12 120 33C116 39 118 42 124 42H154Q172 42 172 60V90C172 96 169 98 163 94C142 82 134 100 134 110C134 120 142 138 163 126C169 122 172 124 172 130V164Q172 182 154 182H38Q20 182 20 164V60Q20 42 38 42Z" fill="none" stroke="url(#m-s)" stroke-width="3"/></g></svg>
